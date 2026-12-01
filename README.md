@@ -1,8 +1,77 @@
-# ATLAS.IA — Website institucional
+<div align="center">
 
-Site institucional estático da ATLAS.IA, desenvolvido em HTML, CSS e JavaScript puro.
+  <img src="assets/atlas-logo.png" alt="ATLAS.IA" width="220">
 
-## Executar localmente
+  # ATLAS.IA — Site institucional
+
+  **Inteligência ao seu lado. Tecnologia com propósito.**
+
+  [![HTML5](https://img.shields.io/badge/HTML5-Estrutura-e34f26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/docs/Web/HTML)
+  [![CSS3](https://img.shields.io/badge/CSS3-Estilos-1572b6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/docs/Web/CSS)
+  [![JavaScript](https://img.shields.io/badge/JavaScript-Interações-f7df1e?style=for-the-badge&logo=javascript&logoColor=111)](https://developer.mozilla.org/docs/Web/JavaScript)
+
+  Site institucional da ATLAS.IA, apresentando soluções, tecnologia, metodologia de trabalho, ecossistema e canais de contato.
+
+</div>
+
+---
+
+## ✦ Visão geral
+
+O site apresenta a ATLAS.IA como uma iniciativa de tecnologia focada em inteligência artificial aplicada, automação, engenharia de dados e desenvolvimento de soluções sob medida.
+
+A experiência visual segue uma direção editorial enterprise, com azul profundo, turquesa, superfícies claras, tipografia Manrope e DM Sans e composição responsiva.
+
+## ◈ Seções do site
+
+| Seção | Descrição |
+|---|---|
+| Início | Apresentação e proposta de valor da ATLAS.IA |
+| Nossa visão | Problemas que buscamos resolver |
+| Soluções | IA aplicada, automação, dados, sistemas, governança e workshops |
+| Setores | Contextos de atuação e oportunidades |
+| Tecnologia ATLAS | Visão da arquitetura modular e do ATLAS Harness |
+| Como atuamos | Etapas, formatos de colaboração e indicadores |
+| Sobre | História e visão do projeto |
+| Parceiros | Carrossel contínuo com links para os sites oficiais |
+| Contato | Formulário que prepara uma mensagem no aplicativo de e-mail |
+
+## 🧩 Tecnologias
+
+- **HTML5:** estrutura semântica e metadados.
+- **CSS3:** identidade visual, responsividade, animações e carrossel de parceiros.
+- **JavaScript:** navegação mobile, efeitos de entrada e preparação do contato.
+- **Google Fonts:** Manrope e DM Sans.
+
+O projeto não depende de frameworks ou de um processo de build: é um site estático.
+
+## 📁 Estrutura
+
+```text
+ATLAS.IA/
+├── assets/
+│   ├── atlas-logo.png
+│   ├── favicon.svg
+│   └── parceiros/
+│       ├── 1630577539308.jpg
+│       ├── amaggi_logo.jpg
+│       ├── banco_toyota_do_brasil_logo.jpg
+│       ├── bradesco_logo.jpg
+│       ├── carrefour_logo.jpg
+│       ├── digiobrasil_logo.jpg
+│       ├── gpabr_logo.jpg
+│       ├── parquetecsa_logo.jpg
+│       ├── transpetro-3510213755.jpg
+│       └── valid_s_a__logo.jpg
+├── index.html
+├── script.js
+├── styles.css
+└── README.md
+```
+
+## 🚀 Executar localmente
+
+Com Python instalado, abra o terminal na pasta do projeto e execute:
 
 ```bash
 python -m http.server 4173
@@ -10,18 +79,34 @@ python -m http.server 4173
 
 Acesse http://127.0.0.1:4173/.
 
-## Estrutura
+## 🤝 Parceiros
 
-- `index.html` — conteúdo, metadados e estrutura semântica.
-- `styles.css` — identidade visual, layout responsivo e animações.
-- `script.js` — navegação mobile, efeitos de entrada e formulário de contato.
-- `assets/atlas-logo.png` — logotipo.
-- `assets/favicon.svg` — favicon.
+A seção de parceiros utiliza os logotipos mantidos em `assets/parceiros/`. As marcas são apresentadas em uma faixa contínua, com movimento automático, pausa ao passar o mouse ou navegar por teclado e adaptação para telas menores.
 
-## Observações
+Quando foi possível confirmar um endereço institucional, o logotipo direciona ao site oficial correspondente.
 
-O formulário prepara um rascunho no aplicativo de e-mail do visitante; não envia dados a um servidor. Antes da publicação em domínio próprio, configure domínio, URL canônica, metadados sociais e destinatário comercial.
+## ♿ Acessibilidade e experiência
 
-## Design
+- Navegação mobile com atributos de estado acessíveis.
+- Textos alternativos nos logotipos.
+- Links externos com `rel="noopener noreferrer"`.
+- Suporte à preferência do sistema por movimento reduzido.
+- Layout adaptado para desktop, tablet e celular.
 
-Identidade editorial enterprise com azul profundo, turquesa e superfícies claras; tipografia Manrope e DM Sans; layout responsivo e mobile-first.
+## ⚙️ Antes da publicação definitiva
+
+- Definir o domínio oficial e atualizar URL canônica, Open Graph e dados estruturados.
+- Configurar o endereço de e-mail comercial ou integrar o formulário a um backend/CRM.
+- Revisar textos e serviços conforme a disponibilidade real de cada capacidade.
+- Validar todos os links externos e a apresentação em dispositivos reais.
+
+> **Nota sobre o formulário:** atualmente, o envio prepara um rascunho no aplicativo de e-mail do visitante. Nenhum dado é transmitido ou armazenado por um servidor do site.
+
+---
+
+<div align="center">
+
+  **ATLAS.IA**  
+  Inteligência ao seu lado. Tecnologia com propósito.
+
+</div>
