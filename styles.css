@@ -737,3 +737,34 @@ a.partner-logo:hover, a.partner-logo:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   .achievement-pulse, .achievement-award, .award-emblem svg, .emblem-spark { animation: none !important; }
 }
+
+/* ATLAS / destaque da primeira participação no SAVOYA */
+.award-rank {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  margin-top: 14px;
+  font-size: clamp(76px, 9vw, 108px);
+  line-height: .88;
+  letter-spacing: -.075em;
+}
+.award-rank span {
+  color: #168f88;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.achievement-award > strong {
+  max-width: 260px;
+  margin: 0 auto;
+  font-size: 9px;
+  line-height: 1.7;
+  letter-spacing: .11em;
+}
+@media (max-width: 520px) {
+  .award-rank { font-size: 82px; }
+  .award-rank span { font-size: 15px; }
+}
