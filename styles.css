@@ -577,3 +577,16 @@ a.partner-logo:hover, a.partner-logo:focus-visible {
   .achievement-caption { font-size: 7px; }
 }
 @media (prefers-reduced-motion: reduce) { .achievement-stars span { animation: none; } }
+
+/* ATLAS / carrossel de parceiros integrado ao hero */
+.hero-partners { position: relative; z-index: 2; margin-top: 26px; }
+.hero-partners .partners-marquee { padding: 8px 0 10px; }
+.hero-partners .partners-marquee::before { background: linear-gradient(90deg,#f7fafb,transparent); }
+.hero-partners .partners-marquee::after { background: linear-gradient(270deg,#f5f8fa,transparent); }
+.hero-partners .partners-track { animation-duration: 48s; }
+.hero-partners .partner-logo { flex-basis: 164px; height: 88px; padding: 15px 20px; }
+.hero-partners .partner-logo img { max-height: 58px; }
+@media (max-width: 768px) {
+  .hero-partners { margin-top: 20px; }
+  .hero-partners .partner-logo { flex-basis: 145px; height: 78px; padding: 13px 17px; }
+}
