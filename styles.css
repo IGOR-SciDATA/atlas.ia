@@ -596,3 +596,144 @@ a.partner-logo:hover, a.partner-logo:focus-visible {
 .award-rank {
   color: #D4AF37;
 }
+
+/* ATLAS / conquista SAVOYA — integrada à identidade principal */
+.atlas-achievement {
+  padding: 82px 0 32px;
+  color: var(--navy, #10243b);
+  background:
+    radial-gradient(ellipse at 82% 46%, rgba(22,191,176,.075), transparent 38%),
+    linear-gradient(180deg, #f7f9fb 0%, #eef3f6 100%);
+}
+.atlas-achievement::before {
+  opacity: .42;
+  background-image:
+    linear-gradient(rgba(16,36,59,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(16,36,59,.035) 1px, transparent 1px);
+  mask-image: linear-gradient(90deg, transparent, #000 24%, #000 78%, transparent);
+}
+.achievement-copy { max-width: 660px; }
+.achievement-eyebrow { color: #168f88; }
+.achievement-pulse {
+  background: #16bfb0;
+  box-shadow: 0 0 0 4px rgba(22,191,176,.12), 0 0 14px rgba(22,191,176,.45);
+  animation: achievementPulse 2.8s ease-in-out infinite;
+}
+@keyframes achievementPulse {
+  0%,100% { box-shadow: 0 0 0 4px rgba(22,191,176,.10), 0 0 12px rgba(22,191,176,.28); }
+  50% { box-shadow: 0 0 0 7px rgba(22,191,176,.035), 0 0 19px rgba(22,191,176,.5); }
+}
+.achievement-copy h2 { color: #10243b; }
+.achievement-copy h2 em { color: #168f88; }
+.achievement-lead { color: #596b7b; }
+.achievement-lead strong { color: #10243b; }
+.achievement-meta span {
+  color: #526879;
+  background: rgba(255,255,255,.7);
+  border-color: rgba(16,36,59,.11);
+}
+.achievement-link {
+  color: #117f79;
+  border-bottom-color: rgba(22,191,176,.38);
+}
+.achievement-link:hover { color: #10243b; }
+.achievement-award {
+  isolation: isolate;
+  padding: 27px 30px 24px;
+  border: 1px solid rgba(16,36,59,.10);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fff 0%, #f9fbfc 100%);
+  box-shadow: 0 24px 60px rgba(16,36,59,.09), inset 0 1px 0 #fff;
+  backdrop-filter: none;
+  animation: awardReveal .85s cubic-bezier(.2,.75,.25,1) both;
+}
+@keyframes awardReveal {
+  from { opacity: 0; transform: translateY(18px) scale(.985); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.achievement-award::before {
+  border-color: rgba(22,191,176,.13);
+}
+.award-topline { color: #526879; }
+.award-status {
+  padding: 6px 9px;
+  color: #13877f;
+  background: rgba(22,191,176,.09);
+  border: 1px solid rgba(22,191,176,.18);
+  border-radius: 999px;
+  font-size: 7px;
+  letter-spacing: .14em;
+}
+.award-emblem {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 94px;
+  height: 94px;
+  margin: 24px auto 3px;
+  border: 1px solid rgba(22,191,176,.22);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(22,191,176,.12), rgba(22,191,176,.025) 68%, transparent 70%);
+}
+.award-emblem svg {
+  position: relative;
+  z-index: 2;
+  width: 43px;
+  height: 43px;
+  fill: none;
+  stroke: #168f88;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 2px 8px rgba(22,191,176,.18));
+  animation: trophyFloat 3.6s ease-in-out infinite;
+}
+@keyframes trophyFloat {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+.emblem-orbit {
+  position: absolute;
+  inset: 8px -5px;
+  border: 1px solid rgba(22,191,176,.20);
+  border-radius: 50%;
+  transform: rotate(-28deg);
+}
+.emblem-orbit-two {
+  inset: -5px 8px;
+  border-color: rgba(16,36,59,.10);
+  transform: rotate(34deg);
+}
+.emblem-spark {
+  position: absolute;
+  top: 4px;
+  right: 7px;
+  color: #c49a43;
+  font-size: 13px;
+  animation: sparkBlink 2.6s ease-in-out infinite;
+}
+@keyframes sparkBlink { 0%,100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.12); } }
+.award-rank {
+  margin-top: 12px;
+  color: #10243b;
+  text-align: center;
+  text-shadow: none;
+}
+.award-rank span { color: #168f88; }
+.award-divider {
+  background: linear-gradient(90deg, transparent, rgba(22,191,176,.55), transparent);
+}
+.achievement-award > strong { display: block; color: #526879; text-align: center; }
+.award-footer { border-top-color: rgba(16,36,59,.10); }
+.award-footer span { color: #526879; }
+.achievement-caption {
+  border-top-color: rgba(16,36,59,.10);
+  color: #8293a1;
+}
+@media (max-width: 768px) {
+  .atlas-achievement { padding-top: 62px; }
+  .award-emblem { margin-top: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .achievement-pulse, .achievement-award, .award-emblem svg, .emblem-spark { animation: none !important; }
+}
