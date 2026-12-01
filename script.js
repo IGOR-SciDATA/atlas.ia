@@ -1,5 +1,3 @@
-[Reading 72 lines from start (total: 72 lines, 0 remaining)]
-
 const menuToggle = document.querySelector(".menu-toggle");
 const mainNav = document.querySelector(".main-nav");
 
