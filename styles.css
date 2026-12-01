@@ -590,3 +590,9 @@ a.partner-logo:hover, a.partner-logo:focus-visible {
   .hero-partners { margin-top: 20px; }
   .hero-partners .partner-logo { flex-basis: 145px; height: 78px; padding: 13px 17px; }
 }
+
+/* ATLAS / conquista SAVOYA — destaque em azul-ciano */
+.achievement-copy h2 em,
+.award-rank {
+  color: #7dd3fc;
+}
