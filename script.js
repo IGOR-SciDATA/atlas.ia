@@ -41,4 +41,59 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
   revealTargets.forEach((element) => element.classList.add("is-visible"));
 }
 
-// O formulário é enviado pelo endpoint FormSubmit definido no HTML.
+// Envio em segundo plano pelo AJAX oficial do FormSubmit: o visitante permanece no site.
+const contactForm = document.querySelector("#contact-form");
+const formNote = document.querySelector("#form-note");
+
+if (contactForm && formNote) {
+  contactForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    if (!contactForm.reportValidity()) return;
+
+    const submitButton = contactForm.querySelector('button[type="submit"]');
+    const originalButtonText = submitButton ? submitButton.innerHTML : "";
+    const formData = new FormData(contactForm);
+    const payload = {
+      name: formData.get("name"),
+      company: formData.get("company") || "Não informado",
+      email: formData.get("email"),
+      challenge: formData.get("challenge"),
+      _subject: "Novo contato pelo site da ATLAS.IA",
+      _template: "table",
+      _honey: formData.get("_honey") || ""
+    };
+
+    if (submitButton) {
+      submitButton.disabled = true;
+      submitButton.textContent = "Enviando...";
+    }
+    formNote.textContent = "Enviando sua mensagem com segurança...";
+
+    try {
+      const response = await fetch("https://formsubmit.co/ajax/igor.seferino@gmail.com", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json"
+        },
+        body: JSON.stringify(payload)
+      });
+      const result = await response.json();
+
+      if (!response.ok || result.success !== "true" && result.success !== true) {
+        throw new Error(result.message || "O serviço não confirmou o recebimento.");
+      }
+
+      formNote.textContent = "Mensagem enviada! Obrigado pelo contato. A equipe ATLAS.IA recebeu sua solicitação.";
+      contactForm.reset();
+    } catch (error) {
+      console.error("Falha ao enviar formulário ATLAS.IA:", error);
+      formNote.textContent = "Não foi possível confirmar o envio agora. Tente novamente em instantes ou entre em contato diretamente pelo e-mail da ATLAS.IA.";
+    } finally {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.innerHTML = originalButtonText;
+      }
+    }
+  });
+}
