@@ -41,32 +41,4 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
   revealTargets.forEach((element) => element.classList.add("is-visible"));
 }
 
-// Sem endereço comercial configurado, o formulário prepara um rascunho local
-// para o visitante escolher o destinatário. Nenhum dado é enviado a um servidor.
-const contactForm = document.querySelector("#contact-form");
-const formNote = document.querySelector("#form-note");
-
-if (contactForm) {
-  contactForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-    if (!contactForm.reportValidity()) return;
-
-    const formData = new FormData(contactForm);
-    const subject = "Conversa com a ATLAS.IA";
-    const body = [
-      "Olá, equipe ATLAS.IA!",
-      "",
-      "Gostaria de conversar sobre uma oportunidade.",
-      "",
-      "Nome: " + formData.get("name"),
-      "Empresa: " + (formData.get("company") || "Não informado"),
-      "E-mail: " + formData.get("email"),
-      "",
-      "Desafio:",
-      formData.get("challenge")
-    ].join("\n");
-
-    window.location.href = "mailto:?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-    formNote.textContent = "Rascunho preparado no seu aplicativo de e-mail. Escolha o destinatário oficial da ATLAS.IA antes de enviar.";
-  });
-}
+// O formulário é enviado pelo endpoint FormSubmit definido no HTML.
