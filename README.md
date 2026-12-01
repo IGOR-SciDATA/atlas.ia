@@ -79,6 +79,17 @@ python -m http.server 4173
 
 Acesse http://127.0.0.1:4173/.
 
+## 🏆 Nossa conquista
+
+A ATLAS.IA foi selecionada em **9º lugar entre 20 projetos** na modalidade **Pré-incubação — Não Residente** do **SAVOYA Incubadora**, por meio do Chamamento Público SDGE nº 007/2026. A seleção marca a entrada da startup no ecossistema de inovação do Parque Tecnológico de Santo André.
+
+- Resultado final: 25 de novembro de 2026.
+- Posição: 9º lugar.
+- Nota final: 3,29.
+- Modalidade: Pré-incubação — Não Residente.
+
+[Consulte a divulgação oficial da Prefeitura de Santo André](https://web.santoandre.sp.gov.br/portal/noticias/0/3/21201/parque-tecnologico-de-santo-andre-divulga-resultado-de-edital-do-programa-savoya-incubadora/).
+
 ## 🤝 Parceiros
 
 A seção de parceiros utiliza os logotipos mantidos em `assets/parceiros/`. As marcas são apresentadas em uma faixa contínua, com movimento automático, pausa ao passar o mouse ou navegar por teclado e adaptação para telas menores.
